@@ -1,0 +1,136 @@
+# SAP S/4HANA Clean Core & ABAP Cloud Successor Cheatsheet
+
+[![SAP Clean Core Check Action](https://img.shields.io/badge/GitHub%20Action-sap--clean--core--action-2563eb?logo=githubactions&logoColor=white)](https://github.com/enwecklerpro/sap-clean-core-action)
+[![Live Bulk Clean Core Checker](https://img.shields.io/badge/Free%20Tool-Bulk%20Clean%20Core%20Checker-059669)](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)
+[![Sample Audit Report](https://img.shields.io/badge/Sample-Preflight%20Audit%20Report-0f172a)](https://api.erppreflight.com/api/v1/public/tools/sample-report?locale=en)
+
+A data-verified quick reference mapping **45 classic SAP ECC & S/4HANA tables, BAPIs, function modules, and classes** to their official **ABAP Cloud (Tier 1) released successors** from the official **SAP Cloudification Repository**.
+
+> Every status badge, verdict, and cloud successor in this cheatsheet is generated directly from official SAP Cloudification Repository release contracts (Knowledge Snapshot `#4`, SHA-256 `eb3f05610948`) via [ERP Preflight](https://erppreflight.com/en) — zero guesswork or unverified mappings.
+
+## Quick Tools
+
+- **Check your own SE80 / ATC object list (up to 50 objects free):** [ERP Preflight Bulk Clean Core Checker](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)
+- **Automate Clean Core checks on every `abapGit` Pull Request:** [`enwecklerpro/sap-clean-core-action@v1`](https://github.com/enwecklerpro/sap-clean-core-action)
+- **Browse all SAP Clean Core & Cloud Migration guides:** [Clean Core Directory](https://erppreflight.com/en/sap/clean-core) · [Cloud Migration Hub](https://erppreflight.com/en/sap/cloud/migration)
+- **See a full 21-engine audit output:** [Sample SAP S/4HANA Preflight Report (HTML/PDF)](https://api.erppreflight.com/api/v1/public/tools/sample-report?locale=en)
+
+## Table of Contents
+
+- [Materials Management & Inventory (MM)](#materials-management--inventory-mm) (15 objects)
+- [Sales, Delivery & Billing (SD)](#sales-delivery--billing-sd) (11 objects)
+- [Finance, General Ledger & Business Partner (FI / CO)](#finance-general-ledger--business-partner-fi--co) (8 objects)
+- [Production, Quality & Application Platform (PP / QM / Basis)](#production-quality--application-platform-pp--qm--basis) (11 objects)
+- [Embed Live Clean Core Badges in Your Own Repo](#embed-live-clean-core-badges-in-your-own-repo)
+- [Automate Checks in GitHub Actions CI](#automate-checks-in-github-actions-ci)
+- [Data Provenance & Refresh](#data-provenance--refresh)
+
+## Materials Management & Inventory (MM)
+
+| SAP Object | Type | Live Clean Core Status | Official SAP Cloud Successor(s) | Guides |
+| --- | --- | --- | --- | --- |
+| [`MARA`](https://erppreflight.com/en/sap/clean-core/mara) | `TABL` | [![MARA Clean Core](https://erppreflight.com/api/badge/clean-core/mara.svg)](https://erppreflight.com/en/sap/clean-core/mara) | [`I_PRODUCT`](https://erppreflight.com/en/sap/clean-core/i-product), [`I_PRODUCTPROCUREMENT`](https://erppreflight.com/en/sap/clean-core/i-productprocurement), [`I_PRODUCTQM`](https://erppreflight.com/en/sap/clean-core/i-productqm), [`I_PRODUCTSALES`](https://erppreflight.com/en/sap/clean-core/i-productsales) (+1 more) | [Status](https://erppreflight.com/en/sap/clean-core/mara) · [Migration](https://erppreflight.com/en/sap/cloud/migration/mara) |
+| [`MARC`](https://erppreflight.com/en/sap/clean-core/marc) | `TABL` | [![MARC Clean Core](https://erppreflight.com/api/badge/clean-core/marc.svg)](https://erppreflight.com/en/sap/clean-core/marc) | [`I_PRODUCTPLANTBASIC`](https://erppreflight.com/en/sap/clean-core/i-productplantbasic), [`I_PRODUCTPLANTCOSTING`](https://erppreflight.com/en/sap/clean-core/i-productplantcosting), [`I_PRODUCTPLANTFORECAST`](https://erppreflight.com/en/sap/clean-core/i-productplantforecast), [`I_PRODUCTPLANTINTLTRD`](https://erppreflight.com/en/sap/clean-core/i-productplantintltrd) (+5 more) | [Status](https://erppreflight.com/en/sap/clean-core/marc) · [Migration](https://erppreflight.com/en/sap/cloud/migration/marc) |
+| [`MARD`](https://erppreflight.com/en/sap/clean-core/mard) | `TABL` | [![MARD Clean Core](https://erppreflight.com/api/badge/clean-core/mard.svg)](https://erppreflight.com/en/sap/clean-core/mard) | [`I_PRODUCTSTORAGELOCATIONBASIC`](https://erppreflight.com/en/sap/clean-core/i-productstoragelocationbasic) | [Status](https://erppreflight.com/en/sap/clean-core/mard) · [Migration](https://erppreflight.com/en/sap/cloud/migration/mard) |
+| [`MKPF`](https://erppreflight.com/en/sap/clean-core/mkpf) | `TABL` | [![MKPF Clean Core](https://erppreflight.com/api/badge/clean-core/mkpf.svg)](https://erppreflight.com/en/sap/clean-core/mkpf) | [`I_MATERIALDOCUMENTHEADER_2`](https://erppreflight.com/en/sap/clean-core/i-materialdocumentheader-2) | [Status](https://erppreflight.com/en/sap/clean-core/mkpf) · [Migration](https://erppreflight.com/en/sap/cloud/migration/mkpf) |
+| [`MSEG`](https://erppreflight.com/en/sap/clean-core/mseg) | `TABL` | [![MSEG Clean Core](https://erppreflight.com/api/badge/clean-core/mseg.svg)](https://erppreflight.com/en/sap/clean-core/mseg) | [`I_MATERIALDOCUMENTITEM_2`](https://erppreflight.com/en/sap/clean-core/i-materialdocumentitem-2) | [Status](https://erppreflight.com/en/sap/clean-core/mseg) · [Migration](https://erppreflight.com/en/sap/cloud/migration/mseg) |
+| [`MSKA`](https://erppreflight.com/en/sap/clean-core/mska) | `TABL` | [![MSKA Clean Core](https://erppreflight.com/api/badge/clean-core/mska.svg)](https://erppreflight.com/en/sap/clean-core/mska) | [`I_MATERIALSTOCK`](https://erppreflight.com/en/sap/clean-core/i-materialstock) | [Status](https://erppreflight.com/en/sap/clean-core/mska) · [Migration](https://erppreflight.com/en/sap/cloud/migration/mska) |
+| [`MSLB`](https://erppreflight.com/en/sap/clean-core/mslb) | `TABL` | [![MSLB Clean Core](https://erppreflight.com/api/badge/clean-core/mslb.svg)](https://erppreflight.com/en/sap/clean-core/mslb) | [`I_MATERIALSTOCK`](https://erppreflight.com/en/sap/clean-core/i-materialstock) | [Status](https://erppreflight.com/en/sap/clean-core/mslb) · [Migration](https://erppreflight.com/en/sap/cloud/migration/mslb) |
+| [`EKKO`](https://erppreflight.com/en/sap/clean-core/ekko) | `TABL` | [![EKKO Clean Core](https://erppreflight.com/api/badge/clean-core/ekko.svg)](https://erppreflight.com/en/sap/clean-core/ekko) | [`I_PURCHASEORDERAPI01`](https://erppreflight.com/en/sap/clean-core/i-purchaseorderapi01) | [Status](https://erppreflight.com/en/sap/clean-core/ekko) · [Migration](https://erppreflight.com/en/sap/cloud/migration/ekko) |
+| [`EKPO`](https://erppreflight.com/en/sap/clean-core/ekpo) | `TABL` | [![EKPO Clean Core](https://erppreflight.com/api/badge/clean-core/ekpo.svg)](https://erppreflight.com/en/sap/clean-core/ekpo) | [`I_PURCHASEORDERITEMAPI01`](https://erppreflight.com/en/sap/clean-core/i-purchaseorderitemapi01) | [Status](https://erppreflight.com/en/sap/clean-core/ekpo) · [Migration](https://erppreflight.com/en/sap/cloud/migration/ekpo) |
+| [`EBAN`](https://erppreflight.com/en/sap/clean-core/eban) | `TABL` | [![EBAN Clean Core](https://erppreflight.com/api/badge/clean-core/eban.svg)](https://erppreflight.com/en/sap/clean-core/eban) | [`I_PURCHASEREQUISITIONITEMAPI01`](https://erppreflight.com/en/sap/clean-core/i-purchaserequisitionitemapi01) | [Status](https://erppreflight.com/en/sap/clean-core/eban) · [Migration](https://erppreflight.com/en/sap/cloud/migration/eban) |
+| [`BAPI_MATERIAL_SAVEDATA`](https://erppreflight.com/en/sap/clean-core/bapi-material-savedata) | `FUNC` | [![BAPI_MATERIAL_SAVEDATA Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-material-savedata.svg)](https://erppreflight.com/en/sap/clean-core/bapi-material-savedata) | [`I_PRODUCTTP_2`](https://erppreflight.com/en/sap/clean-core/i-producttp-2) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-material-savedata) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-material-savedata) |
+| [`BAPI_PO_CREATE1`](https://erppreflight.com/en/sap/clean-core/bapi-po-create1) | `FUNC` | [![BAPI_PO_CREATE1 Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-po-create1.svg)](https://erppreflight.com/en/sap/clean-core/bapi-po-create1) | [`I_PURCHASEORDERTP_2`](https://erppreflight.com/en/sap/clean-core/i-purchaseordertp-2) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-po-create1) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-po-create1) |
+| [`BAPI_PR_GETDETAIL`](https://erppreflight.com/en/sap/clean-core/bapi-pr-getdetail) | `FUNC` | [![BAPI_PR_GETDETAIL Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-pr-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-pr-getdetail) | [`I_PURCHASEREQUISITIONTP`](https://erppreflight.com/en/sap/clean-core/i-purchaserequisitiontp) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-pr-getdetail) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-pr-getdetail) |
+| [`BAPI_GOODSMVT_CREATE`](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-create) | `FUNC` | [![BAPI_GOODSMVT_CREATE Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-goodsmvt-create.svg)](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-create) | [`I_MATERIALDOCUMENTTP`](https://erppreflight.com/en/sap/clean-core/i-materialdocumenttp) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-create) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-goodsmvt-create) |
+| [`BAPI_GOODSMVT_CANCEL`](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-cancel) | `FUNC` | [![BAPI_GOODSMVT_CANCEL Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-goodsmvt-cancel.svg)](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-cancel) | [`I_MATERIALDOCUMENTTP`](https://erppreflight.com/en/sap/clean-core/i-materialdocumenttp) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-cancel) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-goodsmvt-cancel) |
+
+> **Run live batch check for all 15 MM objects:** [Open preloaded in Bulk Clean Core Checker →](https://erppreflight.com/en/tools/clean-core-lookup?bulk=MARA%2CMARC%2CMARD%2CMKPF%2CMSEG%2CMSKA%2CMSLB%2CEKKO%2CEKPO%2CEBAN%2CBAPI_MATERIAL_SAVEDATA%2CBAPI_PO_CREATE1%2CBAPI_PR_GETDETAIL%2CBAPI_GOODSMVT_CREATE%2CBAPI_GOODSMVT_CANCEL#bulk-check)
+
+## Sales, Delivery & Billing (SD)
+
+| SAP Object | Type | Live Clean Core Status | Official SAP Cloud Successor(s) | Guides |
+| --- | --- | --- | --- | --- |
+| [`VBAK`](https://erppreflight.com/en/sap/clean-core/vbak) | `TABL` | [![VBAK Clean Core](https://erppreflight.com/api/badge/clean-core/vbak.svg)](https://erppreflight.com/en/sap/clean-core/vbak) | [`I_SALESDOCUMENT`](https://erppreflight.com/en/sap/clean-core/i-salesdocument) | [Status](https://erppreflight.com/en/sap/clean-core/vbak) · [Migration](https://erppreflight.com/en/sap/cloud/migration/vbak) |
+| [`VBAP`](https://erppreflight.com/en/sap/clean-core/vbap) | `TABL` | [![VBAP Clean Core](https://erppreflight.com/api/badge/clean-core/vbap.svg)](https://erppreflight.com/en/sap/clean-core/vbap) | [`I_SALESDOCUMENTITEM`](https://erppreflight.com/en/sap/clean-core/i-salesdocumentitem) | [Status](https://erppreflight.com/en/sap/clean-core/vbap) · [Migration](https://erppreflight.com/en/sap/cloud/migration/vbap) |
+| [`LIKP`](https://erppreflight.com/en/sap/clean-core/likp) | `TABL` | [![LIKP Clean Core](https://erppreflight.com/api/badge/clean-core/likp.svg)](https://erppreflight.com/en/sap/clean-core/likp) | [`I_DELIVERYDOCUMENT`](https://erppreflight.com/en/sap/clean-core/i-deliverydocument) | [Status](https://erppreflight.com/en/sap/clean-core/likp) · [Migration](https://erppreflight.com/en/sap/cloud/migration/likp) |
+| [`LIPS`](https://erppreflight.com/en/sap/clean-core/lips) | `TABL` | [![LIPS Clean Core](https://erppreflight.com/api/badge/clean-core/lips.svg)](https://erppreflight.com/en/sap/clean-core/lips) | [`I_DELIVERYDOCUMENTITEM`](https://erppreflight.com/en/sap/clean-core/i-deliverydocumentitem) | [Status](https://erppreflight.com/en/sap/clean-core/lips) · [Migration](https://erppreflight.com/en/sap/cloud/migration/lips) |
+| [`VBRK`](https://erppreflight.com/en/sap/clean-core/vbrk) | `TABL` | [![VBRK Clean Core](https://erppreflight.com/api/badge/clean-core/vbrk.svg)](https://erppreflight.com/en/sap/clean-core/vbrk) | [`I_BILLINGDOCUMENTBASIC`](https://erppreflight.com/en/sap/clean-core/i-billingdocumentbasic) | [Status](https://erppreflight.com/en/sap/clean-core/vbrk) · [Migration](https://erppreflight.com/en/sap/cloud/migration/vbrk) |
+| [`VBRP`](https://erppreflight.com/en/sap/clean-core/vbrp) | `TABL` | [![VBRP Clean Core](https://erppreflight.com/api/badge/clean-core/vbrp.svg)](https://erppreflight.com/en/sap/clean-core/vbrp) | [`I_BILLINGDOCUMENTITEMBASIC`](https://erppreflight.com/en/sap/clean-core/i-billingdocumentitembasic) | [Status](https://erppreflight.com/en/sap/clean-core/vbrp) · [Migration](https://erppreflight.com/en/sap/cloud/migration/vbrp) |
+| [`KNA1`](https://erppreflight.com/en/sap/clean-core/kna1) | `TABL` | [![KNA1 Clean Core](https://erppreflight.com/api/badge/clean-core/kna1.svg)](https://erppreflight.com/en/sap/clean-core/kna1) | [`I_CUSTOMER`](https://erppreflight.com/en/sap/clean-core/i-customer) | [Status](https://erppreflight.com/en/sap/clean-core/kna1) · [Migration](https://erppreflight.com/en/sap/cloud/migration/kna1) |
+| [`KNVV`](https://erppreflight.com/en/sap/clean-core/knvv) | `TABL` | [![KNVV Clean Core](https://erppreflight.com/api/badge/clean-core/knvv.svg)](https://erppreflight.com/en/sap/clean-core/knvv) | [`I_CUSTOMERSALESAREA`](https://erppreflight.com/en/sap/clean-core/i-customersalesarea) | [Status](https://erppreflight.com/en/sap/clean-core/knvv) · [Migration](https://erppreflight.com/en/sap/cloud/migration/knvv) |
+| [`BAPI_BILLINGDOC_GETDETAIL`](https://erppreflight.com/en/sap/clean-core/bapi-billingdoc-getdetail) | `FUNC` | [![BAPI_BILLINGDOC_GETDETAIL Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-billingdoc-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-billingdoc-getdetail) | [`I_BILLINGDOCUMENT`](https://erppreflight.com/en/sap/clean-core/i-billingdocument) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-billingdoc-getdetail) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-billingdoc-getdetail) |
+| [`BAPI_SALESORDER_CREATEFROMDAT2`](https://erppreflight.com/en/sap/clean-core/bapi-salesorder-createfromdat2) | `FUNC` | [![BAPI_SALESORDER_CREATEFROMDAT2 Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-salesorder-createfromdat2.svg)](https://erppreflight.com/en/sap/clean-core/bapi-salesorder-createfromdat2) | [`I_SALESORDERTP`](https://erppreflight.com/en/sap/clean-core/i-salesordertp) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-salesorder-createfromdat2) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-salesorder-createfromdat2) |
+| [`BAPI_OUTB_DELIVERY_CREATE_SLS`](https://erppreflight.com/en/sap/clean-core/bapi-outb-delivery-create-sls) | `FUNC` | [![BAPI_OUTB_DELIVERY_CREATE_SLS Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-outb-delivery-create-sls.svg)](https://erppreflight.com/en/sap/clean-core/bapi-outb-delivery-create-sls) | — | [Status](https://erppreflight.com/en/sap/clean-core/bapi-outb-delivery-create-sls) |
+
+> **Run live batch check for all 11 SD objects:** [Open preloaded in Bulk Clean Core Checker →](https://erppreflight.com/en/tools/clean-core-lookup?bulk=VBAK%2CVBAP%2CLIKP%2CLIPS%2CVBRK%2CVBRP%2CKNA1%2CKNVV%2CBAPI_BILLINGDOC_GETDETAIL%2CBAPI_SALESORDER_CREATEFROMDAT2%2CBAPI_OUTB_DELIVERY_CREATE_SLS#bulk-check)
+
+## Finance, General Ledger & Business Partner (FI / CO)
+
+| SAP Object | Type | Live Clean Core Status | Official SAP Cloud Successor(s) | Guides |
+| --- | --- | --- | --- | --- |
+| [`BKPF`](https://erppreflight.com/en/sap/clean-core/bkpf) | `TABL` | [![BKPF Clean Core](https://erppreflight.com/api/badge/clean-core/bkpf.svg)](https://erppreflight.com/en/sap/clean-core/bkpf) | [`I_JOURNALENTRY`](https://erppreflight.com/en/sap/clean-core/i-journalentry) | [Status](https://erppreflight.com/en/sap/clean-core/bkpf) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bkpf) |
+| [`BSEG`](https://erppreflight.com/en/sap/clean-core/bseg) | `TABL` | [![BSEG Clean Core](https://erppreflight.com/api/badge/clean-core/bseg.svg)](https://erppreflight.com/en/sap/clean-core/bseg) | [`I_OPERATIONALACCTGDOCITEM`](https://erppreflight.com/en/sap/clean-core/i-operationalacctgdocitem) | [Status](https://erppreflight.com/en/sap/clean-core/bseg) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bseg) |
+| [`ACDOCA`](https://erppreflight.com/en/sap/clean-core/acdoca) | `TABL` | [![ACDOCA Clean Core](https://erppreflight.com/api/badge/clean-core/acdoca.svg)](https://erppreflight.com/en/sap/clean-core/acdoca) | [`I_GLACCOUNTLINEITEM`](https://erppreflight.com/en/sap/clean-core/i-glaccountlineitem), [`I_GLACCOUNTLINEITEMRAWDATA`](https://erppreflight.com/en/sap/clean-core/i-glaccountlineitemrawdata), [`I_JOURNALENTRYITEM`](https://erppreflight.com/en/sap/clean-core/i-journalentryitem) | [Status](https://erppreflight.com/en/sap/clean-core/acdoca) · [Migration](https://erppreflight.com/en/sap/cloud/migration/acdoca) |
+| [`LFA1`](https://erppreflight.com/en/sap/clean-core/lfa1) | `TABL` | [![LFA1 Clean Core](https://erppreflight.com/api/badge/clean-core/lfa1.svg)](https://erppreflight.com/en/sap/clean-core/lfa1) | [`I_SUPPLIER`](https://erppreflight.com/en/sap/clean-core/i-supplier) | [Status](https://erppreflight.com/en/sap/clean-core/lfa1) · [Migration](https://erppreflight.com/en/sap/cloud/migration/lfa1) |
+| [`SKA1`](https://erppreflight.com/en/sap/clean-core/ska1) | `TABL` | [![SKA1 Clean Core](https://erppreflight.com/api/badge/clean-core/ska1.svg)](https://erppreflight.com/en/sap/clean-core/ska1) | [`I_GLACCOUNTINCHARTOFACCOUNTS`](https://erppreflight.com/en/sap/clean-core/i-glaccountinchartofaccounts) | [Status](https://erppreflight.com/en/sap/clean-core/ska1) · [Migration](https://erppreflight.com/en/sap/cloud/migration/ska1) |
+| [`CSKS`](https://erppreflight.com/en/sap/clean-core/csks) | `TABL` | [![CSKS Clean Core](https://erppreflight.com/api/badge/clean-core/csks.svg)](https://erppreflight.com/en/sap/clean-core/csks) | [`I_COSTCENTER`](https://erppreflight.com/en/sap/clean-core/i-costcenter) | [Status](https://erppreflight.com/en/sap/clean-core/csks) · [Migration](https://erppreflight.com/en/sap/cloud/migration/csks) |
+| [`BAPI_ACC_DOCUMENT_POST`](https://erppreflight.com/en/sap/clean-core/bapi-acc-document-post) | `FUNC` | [![BAPI_ACC_DOCUMENT_POST Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-acc-document-post.svg)](https://erppreflight.com/en/sap/clean-core/bapi-acc-document-post) | — | [Status](https://erppreflight.com/en/sap/clean-core/bapi-acc-document-post) |
+| [`I_JOURNALENTRYITEM`](https://erppreflight.com/en/sap/clean-core/i-journalentryitem) | `CDS_STOB` | [![I_JOURNALENTRYITEM Clean Core](https://erppreflight.com/api/badge/clean-core/i-journalentryitem.svg)](https://erppreflight.com/en/sap/clean-core/i-journalentryitem) | Released for ABAP Cloud (Tier 1) | [Status](https://erppreflight.com/en/sap/clean-core/i-journalentryitem) |
+
+> **Run live batch check for all 8 FICO objects:** [Open preloaded in Bulk Clean Core Checker →](https://erppreflight.com/en/tools/clean-core-lookup?bulk=BKPF%2CBSEG%2CACDOCA%2CLFA1%2CSKA1%2CCSKS%2CBAPI_ACC_DOCUMENT_POST%2CI_JOURNALENTRYITEM#bulk-check)
+
+## Production, Quality & Application Platform (PP / QM / Basis)
+
+| SAP Object | Type | Live Clean Core Status | Official SAP Cloud Successor(s) | Guides |
+| --- | --- | --- | --- | --- |
+| [`AFKO`](https://erppreflight.com/en/sap/clean-core/afko) | `TABL` | [![AFKO Clean Core](https://erppreflight.com/api/badge/clean-core/afko.svg)](https://erppreflight.com/en/sap/clean-core/afko) | [`I_MANUFACTURINGORDER`](https://erppreflight.com/en/sap/clean-core/i-manufacturingorder) | [Status](https://erppreflight.com/en/sap/clean-core/afko) · [Migration](https://erppreflight.com/en/sap/cloud/migration/afko) |
+| [`AFPO`](https://erppreflight.com/en/sap/clean-core/afpo) | `TABL` | [![AFPO Clean Core](https://erppreflight.com/api/badge/clean-core/afpo.svg)](https://erppreflight.com/en/sap/clean-core/afpo) | [`I_MANUFACTURINGORDERITEM`](https://erppreflight.com/en/sap/clean-core/i-manufacturingorderitem) | [Status](https://erppreflight.com/en/sap/clean-core/afpo) · [Migration](https://erppreflight.com/en/sap/cloud/migration/afpo) |
+| [`AUFK`](https://erppreflight.com/en/sap/clean-core/aufk) | `TABL` | [![AUFK Clean Core](https://erppreflight.com/api/badge/clean-core/aufk.svg)](https://erppreflight.com/en/sap/clean-core/aufk) | [`I_ORDER`](https://erppreflight.com/en/sap/clean-core/i-order) | [Status](https://erppreflight.com/en/sap/clean-core/aufk) · [Migration](https://erppreflight.com/en/sap/cloud/migration/aufk) |
+| [`RESB`](https://erppreflight.com/en/sap/clean-core/resb) | `TABL` | [![RESB Clean Core](https://erppreflight.com/api/badge/clean-core/resb.svg)](https://erppreflight.com/en/sap/clean-core/resb) | [`I_RESERVATIONDOCUMENTITEM`](https://erppreflight.com/en/sap/clean-core/i-reservationdocumentitem) | [Status](https://erppreflight.com/en/sap/clean-core/resb) · [Migration](https://erppreflight.com/en/sap/cloud/migration/resb) |
+| [`QALS`](https://erppreflight.com/en/sap/clean-core/qals) | `TABL` | [![QALS Clean Core](https://erppreflight.com/api/badge/clean-core/qals.svg)](https://erppreflight.com/en/sap/clean-core/qals) | [`I_INSPECTIONLOT`](https://erppreflight.com/en/sap/clean-core/i-inspectionlot) | [Status](https://erppreflight.com/en/sap/clean-core/qals) · [Migration](https://erppreflight.com/en/sap/cloud/migration/qals) |
+| [`BAPI_PRODORD_RELEASE`](https://erppreflight.com/en/sap/clean-core/bapi-prodord-release) | `FUNC` | [![BAPI_PRODORD_RELEASE Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-prodord-release.svg)](https://erppreflight.com/en/sap/clean-core/bapi-prodord-release) | [`I_PRODUCTIONORDERTP`](https://erppreflight.com/en/sap/clean-core/i-productionordertp) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-prodord-release) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-prodord-release) |
+| [`BAPI_QUALNOT_GETDETAIL`](https://erppreflight.com/en/sap/clean-core/bapi-qualnot-getdetail) | `FUNC` | [![BAPI_QUALNOT_GETDETAIL Clean Core](https://erppreflight.com/api/badge/clean-core/bapi-qualnot-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-qualnot-getdetail) | [`I_QLTYNOTIFICATION`](https://erppreflight.com/en/sap/clean-core/i-qltynotification) | [Status](https://erppreflight.com/en/sap/clean-core/bapi-qualnot-getdetail) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bapi-qualnot-getdetail) |
+| [`BAL_DB_SEARCH`](https://erppreflight.com/en/sap/clean-core/bal-db-search) | `FUNC` | [![BAL_DB_SEARCH Clean Core](https://erppreflight.com/api/badge/clean-core/bal-db-search.svg)](https://erppreflight.com/en/sap/clean-core/bal-db-search) | [`CL_BALI_LOG_DB`](https://erppreflight.com/en/sap/clean-core/cl-bali-log-db) | [Status](https://erppreflight.com/en/sap/clean-core/bal-db-search) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bal-db-search) |
+| [`BAL_LOG_MSG_ADD_FREE_TEXT`](https://erppreflight.com/en/sap/clean-core/bal-log-msg-add-free-text) | `FUNC` | [![BAL_LOG_MSG_ADD_FREE_TEXT Clean Core](https://erppreflight.com/api/badge/clean-core/bal-log-msg-add-free-text.svg)](https://erppreflight.com/en/sap/clean-core/bal-log-msg-add-free-text) | [`CL_BALI_FREE_TEXT_SETTER`](https://erppreflight.com/en/sap/clean-core/cl-bali-free-text-setter), [`CL_BALI_LOG`](https://erppreflight.com/en/sap/clean-core/cl-bali-log) | [Status](https://erppreflight.com/en/sap/clean-core/bal-log-msg-add-free-text) · [Migration](https://erppreflight.com/en/sap/cloud/migration/bal-log-msg-add-free-text) |
+| [`CL_ABAP_TYPEDESCR`](https://erppreflight.com/en/sap/clean-core/cl-abap-typedescr) | `CLAS` | [![CL_ABAP_TYPEDESCR Clean Core](https://erppreflight.com/api/badge/clean-core/cl-abap-typedescr.svg)](https://erppreflight.com/en/sap/clean-core/cl-abap-typedescr) | Released for ABAP Cloud (Tier 1) | [Status](https://erppreflight.com/en/sap/clean-core/cl-abap-typedescr) |
+| [`I_PRODUCTTP_2`](https://erppreflight.com/en/sap/clean-core/i-producttp-2) | `BDEF` | [![I_PRODUCTTP_2 Clean Core](https://erppreflight.com/api/badge/clean-core/i-producttp-2.svg)](https://erppreflight.com/en/sap/clean-core/i-producttp-2) | Released for ABAP Cloud (Tier 1) | [Status](https://erppreflight.com/en/sap/clean-core/i-producttp-2) |
+
+> **Run live batch check for all 11 PP-QM-BASIS objects:** [Open preloaded in Bulk Clean Core Checker →](https://erppreflight.com/en/tools/clean-core-lookup?bulk=AFKO%2CAFPO%2CAUFK%2CRESB%2CQALS%2CBAPI_PRODORD_RELEASE%2CBAPI_QUALNOT_GETDETAIL%2CBAL_DB_SEARCH%2CBAL_LOG_MSG_ADD_FREE_TEXT%2CCL_ABAP_TYPEDESCR%2CI_PRODUCTTP_2#bulk-check)
+
+## Embed Live Clean Core Badges in Your Own Repo
+
+Add auto-updating SVG status badges to any `abapGit` README, Confluence page, or migration tracker:
+
+```markdown
+[![SAP Clean Core: MARA](https://erppreflight.com/api/badge/clean-core/mara.svg)](https://erppreflight.com/en/sap/clean-core/mara)
+[![SAP Clean Core: BSEG](https://erppreflight.com/api/badge/clean-core/bseg.svg)](https://erppreflight.com/en/sap/clean-core/bseg)
+[![SAP Clean Core: I_PRODUCTTP_2](https://erppreflight.com/api/badge/clean-core/i-producttp-2.svg)](https://erppreflight.com/en/sap/clean-core/i-producttp-2)
+```
+
+See [`badges.md`](./badges.md) for copy-paste snippets across all objects in this cheatsheet.
+
+## Automate Checks in GitHub Actions CI
+
+Prevent non-released tables and classic BAPIs from creeping back into your `abapGit` repositories using the zero-setup MIT-licensed GitHub Action:
+
+```yaml
+- name: Run SAP S/4HANA Clean Core Check
+  uses: enwecklerpro/sap-clean-core-action@v1
+  with:
+    path: src
+    min-clean-core-score: '80'
+```
+
+Full workflow docs: [enwecklerpro/sap-clean-core-action](https://github.com/enwecklerpro/sap-clean-core-action) · [ERP Preflight CI/CD Docs](https://erppreflight.com/en/docs/ci-integration)
+
+## Data Provenance & Refresh
+
+- **Source:** Official SAP Cloudification Repository release contracts (indexed weekly by [ERP Preflight](https://erppreflight.com/en))
+- **Verified Snapshot:** Knowledge Snapshot `#4` (`eb3f05610948`)
+- **Reproduce / Refresh:** Run `node scripts/refresh.mjs .` (Node 20+, zero npm dependencies) to regenerate `README.md` and `badges.md` directly from the live public API.
+- **German version (Deutsch):** Every Clean Core & migration guide is also available in German under `https://erppreflight.com/de/sap/clean-core/<slug>` and `https://erppreflight.com/de/tools/clean-core-lookup`.
+
+---
+
+*Independent open-source reference maintained by [Taha Khattari](https://github.com/enwecklerpro) / [ERP Preflight](https://erppreflight.com/en). Not affiliated with SAP SE. SAP, ABAP, Fiori, and S/4HANA are trademarks of SAP SE.*
