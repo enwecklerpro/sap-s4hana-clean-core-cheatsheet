@@ -8,38 +8,58 @@ const WEB_BASE = 'https://erppreflight.com';
 const MODULES = [
   {
     id: 'mm',
-    title: 'Materials Management & Inventory (MM)',
+    title: 'Materials Management & Procurement (MM)',
     slugs: [
-      'mara', 'marc', 'mard', 'mkpf', 'mseg', 'mska', 'mslb',
-      'ekko', 'ekpo', 'eban', 'bapi-material-savedata', 'bapi-po-create1',
+      'mara', 'marc', 'mard', 'mkpf', 'mseg', 'matdoc', 'mska', 'mslb',
+      'ekko', 'ekpo', 'ekbe', 'eban', 'rbkp',
+      'bapi-material-savedata', 'bapi-po-create1', 'bapi-po-getdetail',
       'bapi-pr-getdetail', 'bapi-goodsmvt-create', 'bapi-goodsmvt-cancel',
     ],
   },
   {
     id: 'sd',
-    title: 'Sales, Delivery & Billing (SD)',
+    title: 'Sales, Pricing, Delivery & Billing (SD)',
     slugs: [
-      'vbak', 'vbap', 'likp', 'lips', 'vbrk', 'vbrp', 'kna1', 'knvv',
+      'vbak', 'vbap', 'likp', 'lips', 'vbrk', 'vbrp', 'kna1', 'knvv', 'konv',
+      'le-shp-goodsmovement',
       'bapi-billingdoc-getdetail', 'bapi-salesorder-createfromdat2',
       'bapi-outb-delivery-create-sls',
     ],
   },
   {
     id: 'fico',
-    title: 'Finance, General Ledger & Business Partner (FI / CO)',
+    title: 'Finance, General Ledger & Costing (FI / CO)',
     slugs: [
-      'bkpf', 'bseg', 'acdoca', 'lfa1', 'ska1', 'csks',
-      'bapi-acc-document-post', 'i-journalentryitem',
+      'bkpf', 'bseg', 'acdoca', 'lfa1', 'ska1', 'csks', 't001',
+      'bapi-acc-document-post', 'bapi-acc-act-postings-reverse', 'i-journalentryitem',
     ],
   },
   {
-    id: 'pp-qm-basis',
-    title: 'Production, Quality & Application Platform (PP / QM / Basis)',
+    id: 'pp-qm',
+    title: 'Production Planning & Quality Management (PP / QM)',
     slugs: [
       'afko', 'afpo', 'aufk', 'resb', 'qals',
+      'cs-bom-expl-mat-v2', 'workorder-update',
       'bapi-prodord-release', 'bapi-qualnot-getdetail',
+    ],
+  },
+  {
+    id: 'eam-ewm',
+    title: 'Plant Maintenance & Extended Warehouse (PM / EAM / EWM)',
+    slugs: [
+      'bapi-equi-change', 'bapi-alm-order-maintain',
+      'i-equipment', 'i-functionallocation',
+      '~scwm~ex4-core-cr-int-cr',
+    ],
+  },
+  {
+    id: 'basis',
+    title: 'Application Platform, Jobs, Change Docs & Archiving (Basis)',
+    slugs: [
+      't006', 'cdhdr', 'cdpos',
       'bal-db-search', 'bal-log-msg-add-free-text',
-      'cl-abap-typedescr', 'i-producttp-2',
+      'cl-abap-typedescr', 'cl-abap-context-info',
+      'cl-apj-rt-api', 'cl-arch-reload-api', 'i-producttp-2',
     ],
   },
 ];
@@ -112,7 +132,7 @@ const snapSha = snapshotMeta?.contentSha256 ? snapshotMeta.contentSha256.slice(0
 const lines = [
   '# SAP S/4HANA Clean Core & ABAP Cloud Successor Cheatsheet',
   '',
-  '[![SAP Clean Core Check Action](https://img.shields.io/badge/GitHub%20Action-sap--clean--core--action-2563eb?logo=githubactions&logoColor=white)](https://github.com/enwecklerpro/sap-clean-core-action)',
+  '[![GitHub Marketplace Action](https://img.shields.io/badge/GitHub%20Marketplace-sap--clean--core--action-2563eb?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/sap-s-4hana-clean-core-check)',
   '[![Live Bulk Clean Core Checker](https://img.shields.io/badge/Free%20Tool-Bulk%20Clean%20Core%20Checker-059669)](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)',
   '[![Sample Audit Report](https://img.shields.io/badge/Sample-Preflight%20Audit%20Report-0f172a)](https://api.erppreflight.com/api/v1/public/tools/sample-report?locale=en)',
   '',
@@ -123,7 +143,7 @@ const lines = [
   '## Quick Tools',
   '',
   '- **Check your own SE80 / ATC object list (up to 50 objects free):** [ERP Preflight Bulk Clean Core Checker](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)',
-  '- **Automate Clean Core checks on every `abapGit` Pull Request:** [`enwecklerpro/sap-clean-core-action@v1`](https://github.com/enwecklerpro/sap-clean-core-action)',
+  '- **Automate Clean Core checks on every `abapGit` Pull Request:** [`enwecklerpro/sap-clean-core-action@v1`](https://github.com/marketplace/actions/sap-s-4hana-clean-core-check) ([source](https://github.com/enwecklerpro/sap-clean-core-action))',
   '- **Browse all SAP Clean Core & Cloud Migration guides:** [Clean Core Directory](https://erppreflight.com/en/sap/clean-core) · [Cloud Migration Hub](https://erppreflight.com/en/sap/cloud/migration)',
   '- **See a full 21-engine audit output:** [Sample SAP S/4HANA Preflight Report (HTML/PDF)](https://api.erppreflight.com/api/v1/public/tools/sample-report?locale=en)',
   '',
@@ -168,7 +188,7 @@ lines.push(
   '',
   '## Automate Checks in GitHub Actions CI',
   '',
-  'Prevent non-released tables and classic BAPIs from creeping back into your `abapGit` repositories using the zero-setup MIT-licensed GitHub Action:',
+  'Prevent non-released tables and classic BAPIs from creeping back into your `abapGit` repositories using the zero-setup MIT-licensed GitHub Action ([GitHub Marketplace](https://github.com/marketplace/actions/sap-s-4hana-clean-core-check)):',
   '',
   '```yaml',
   '- name: Run SAP S/4HANA Clean Core Check',

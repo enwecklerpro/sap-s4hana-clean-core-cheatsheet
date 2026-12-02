@@ -2,7 +2,7 @@
 
 Every badge below renders live from `https://erppreflight.com/api/badge/clean-core/<slug>.svg` based on the latest verified SAP Cloudification Repository release contract.
 
-## Materials Management & Inventory (MM)
+## Materials Management & Procurement (MM)
 
 ### MARA
 [![SAP Clean Core: MARA](https://erppreflight.com/api/badge/clean-core/mara.svg)](https://erppreflight.com/en/sap/clean-core/mara)
@@ -34,6 +34,12 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: MSEG](https://erppreflight.com/api/badge/clean-core/mseg.svg)](https://erppreflight.com/en/sap/clean-core/mseg)
 ```
 
+### MATDOC
+[![SAP Clean Core: MATDOC](https://erppreflight.com/api/badge/clean-core/matdoc.svg)](https://erppreflight.com/en/sap/clean-core/matdoc)
+```markdown
+[![SAP Clean Core: MATDOC](https://erppreflight.com/api/badge/clean-core/matdoc.svg)](https://erppreflight.com/en/sap/clean-core/matdoc)
+```
+
 ### MSKA
 [![SAP Clean Core: MSKA](https://erppreflight.com/api/badge/clean-core/mska.svg)](https://erppreflight.com/en/sap/clean-core/mska)
 ```markdown
@@ -58,10 +64,22 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: EKPO](https://erppreflight.com/api/badge/clean-core/ekpo.svg)](https://erppreflight.com/en/sap/clean-core/ekpo)
 ```
 
+### EKBE
+[![SAP Clean Core: EKBE](https://erppreflight.com/api/badge/clean-core/ekbe.svg)](https://erppreflight.com/en/sap/clean-core/ekbe)
+```markdown
+[![SAP Clean Core: EKBE](https://erppreflight.com/api/badge/clean-core/ekbe.svg)](https://erppreflight.com/en/sap/clean-core/ekbe)
+```
+
 ### EBAN
 [![SAP Clean Core: EBAN](https://erppreflight.com/api/badge/clean-core/eban.svg)](https://erppreflight.com/en/sap/clean-core/eban)
 ```markdown
 [![SAP Clean Core: EBAN](https://erppreflight.com/api/badge/clean-core/eban.svg)](https://erppreflight.com/en/sap/clean-core/eban)
+```
+
+### RBKP
+[![SAP Clean Core: RBKP](https://erppreflight.com/api/badge/clean-core/rbkp.svg)](https://erppreflight.com/en/sap/clean-core/rbkp)
+```markdown
+[![SAP Clean Core: RBKP](https://erppreflight.com/api/badge/clean-core/rbkp.svg)](https://erppreflight.com/en/sap/clean-core/rbkp)
 ```
 
 ### BAPI_MATERIAL_SAVEDATA
@@ -74,6 +92,12 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: BAPI_PO_CREATE1](https://erppreflight.com/api/badge/clean-core/bapi-po-create1.svg)](https://erppreflight.com/en/sap/clean-core/bapi-po-create1)
 ```markdown
 [![SAP Clean Core: BAPI_PO_CREATE1](https://erppreflight.com/api/badge/clean-core/bapi-po-create1.svg)](https://erppreflight.com/en/sap/clean-core/bapi-po-create1)
+```
+
+### BAPI_PO_GETDETAIL
+[![SAP Clean Core: BAPI_PO_GETDETAIL](https://erppreflight.com/api/badge/clean-core/bapi-po-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-po-getdetail)
+```markdown
+[![SAP Clean Core: BAPI_PO_GETDETAIL](https://erppreflight.com/api/badge/clean-core/bapi-po-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-po-getdetail)
 ```
 
 ### BAPI_PR_GETDETAIL
@@ -94,7 +118,7 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: BAPI_GOODSMVT_CANCEL](https://erppreflight.com/api/badge/clean-core/bapi-goodsmvt-cancel.svg)](https://erppreflight.com/en/sap/clean-core/bapi-goodsmvt-cancel)
 ```
 
-## Sales, Delivery & Billing (SD)
+## Sales, Pricing, Delivery & Billing (SD)
 
 ### VBAK
 [![SAP Clean Core: VBAK](https://erppreflight.com/api/badge/clean-core/vbak.svg)](https://erppreflight.com/en/sap/clean-core/vbak)
@@ -144,6 +168,18 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: KNVV](https://erppreflight.com/api/badge/clean-core/knvv.svg)](https://erppreflight.com/en/sap/clean-core/knvv)
 ```
 
+### KONV
+[![SAP Clean Core: KONV](https://erppreflight.com/api/badge/clean-core/konv.svg)](https://erppreflight.com/en/sap/clean-core/konv)
+```markdown
+[![SAP Clean Core: KONV](https://erppreflight.com/api/badge/clean-core/konv.svg)](https://erppreflight.com/en/sap/clean-core/konv)
+```
+
+### LE_SHP_GOODSMOVEMENT
+[![SAP Clean Core: LE_SHP_GOODSMOVEMENT](https://erppreflight.com/api/badge/clean-core/le-shp-goodsmovement.svg)](https://erppreflight.com/en/sap/clean-core/le-shp-goodsmovement)
+```markdown
+[![SAP Clean Core: LE_SHP_GOODSMOVEMENT](https://erppreflight.com/api/badge/clean-core/le-shp-goodsmovement.svg)](https://erppreflight.com/en/sap/clean-core/le-shp-goodsmovement)
+```
+
 ### BAPI_BILLINGDOC_GETDETAIL
 [![SAP Clean Core: BAPI_BILLINGDOC_GETDETAIL](https://erppreflight.com/api/badge/clean-core/bapi-billingdoc-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-billingdoc-getdetail)
 ```markdown
@@ -162,7 +198,7 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: BAPI_OUTB_DELIVERY_CREATE_SLS](https://erppreflight.com/api/badge/clean-core/bapi-outb-delivery-create-sls.svg)](https://erppreflight.com/en/sap/clean-core/bapi-outb-delivery-create-sls)
 ```
 
-## Finance, General Ledger & Business Partner (FI / CO)
+## Finance, General Ledger & Costing (FI / CO)
 
 ### BKPF
 [![SAP Clean Core: BKPF](https://erppreflight.com/api/badge/clean-core/bkpf.svg)](https://erppreflight.com/en/sap/clean-core/bkpf)
@@ -200,10 +236,22 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: CSKS](https://erppreflight.com/api/badge/clean-core/csks.svg)](https://erppreflight.com/en/sap/clean-core/csks)
 ```
 
+### T001
+[![SAP Clean Core: T001](https://erppreflight.com/api/badge/clean-core/t001.svg)](https://erppreflight.com/en/sap/clean-core/t001)
+```markdown
+[![SAP Clean Core: T001](https://erppreflight.com/api/badge/clean-core/t001.svg)](https://erppreflight.com/en/sap/clean-core/t001)
+```
+
 ### BAPI_ACC_DOCUMENT_POST
 [![SAP Clean Core: BAPI_ACC_DOCUMENT_POST](https://erppreflight.com/api/badge/clean-core/bapi-acc-document-post.svg)](https://erppreflight.com/en/sap/clean-core/bapi-acc-document-post)
 ```markdown
 [![SAP Clean Core: BAPI_ACC_DOCUMENT_POST](https://erppreflight.com/api/badge/clean-core/bapi-acc-document-post.svg)](https://erppreflight.com/en/sap/clean-core/bapi-acc-document-post)
+```
+
+### BAPI_ACC_ACT_POSTINGS_REVERSE
+[![SAP Clean Core: BAPI_ACC_ACT_POSTINGS_REVERSE](https://erppreflight.com/api/badge/clean-core/bapi-acc-act-postings-reverse.svg)](https://erppreflight.com/en/sap/clean-core/bapi-acc-act-postings-reverse)
+```markdown
+[![SAP Clean Core: BAPI_ACC_ACT_POSTINGS_REVERSE](https://erppreflight.com/api/badge/clean-core/bapi-acc-act-postings-reverse.svg)](https://erppreflight.com/en/sap/clean-core/bapi-acc-act-postings-reverse)
 ```
 
 ### I_JOURNALENTRYITEM
@@ -212,7 +260,7 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: I_JOURNALENTRYITEM](https://erppreflight.com/api/badge/clean-core/i-journalentryitem.svg)](https://erppreflight.com/en/sap/clean-core/i-journalentryitem)
 ```
 
-## Production, Quality & Application Platform (PP / QM / Basis)
+## Production Planning & Quality Management (PP / QM)
 
 ### AFKO
 [![SAP Clean Core: AFKO](https://erppreflight.com/api/badge/clean-core/afko.svg)](https://erppreflight.com/en/sap/clean-core/afko)
@@ -244,6 +292,18 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: QALS](https://erppreflight.com/api/badge/clean-core/qals.svg)](https://erppreflight.com/en/sap/clean-core/qals)
 ```
 
+### CS_BOM_EXPL_MAT_V2
+[![SAP Clean Core: CS_BOM_EXPL_MAT_V2](https://erppreflight.com/api/badge/clean-core/cs-bom-expl-mat-v2.svg)](https://erppreflight.com/en/sap/clean-core/cs-bom-expl-mat-v2)
+```markdown
+[![SAP Clean Core: CS_BOM_EXPL_MAT_V2](https://erppreflight.com/api/badge/clean-core/cs-bom-expl-mat-v2.svg)](https://erppreflight.com/en/sap/clean-core/cs-bom-expl-mat-v2)
+```
+
+### WORKORDER_UPDATE
+[![SAP Clean Core: WORKORDER_UPDATE](https://erppreflight.com/api/badge/clean-core/workorder-update.svg)](https://erppreflight.com/en/sap/clean-core/workorder-update)
+```markdown
+[![SAP Clean Core: WORKORDER_UPDATE](https://erppreflight.com/api/badge/clean-core/workorder-update.svg)](https://erppreflight.com/en/sap/clean-core/workorder-update)
+```
+
 ### BAPI_PRODORD_RELEASE
 [![SAP Clean Core: BAPI_PRODORD_RELEASE](https://erppreflight.com/api/badge/clean-core/bapi-prodord-release.svg)](https://erppreflight.com/en/sap/clean-core/bapi-prodord-release)
 ```markdown
@@ -254,6 +314,58 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: BAPI_QUALNOT_GETDETAIL](https://erppreflight.com/api/badge/clean-core/bapi-qualnot-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-qualnot-getdetail)
 ```markdown
 [![SAP Clean Core: BAPI_QUALNOT_GETDETAIL](https://erppreflight.com/api/badge/clean-core/bapi-qualnot-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-qualnot-getdetail)
+```
+
+## Plant Maintenance & Extended Warehouse (PM / EAM / EWM)
+
+### BAPI_EQUI_CHANGE
+[![SAP Clean Core: BAPI_EQUI_CHANGE](https://erppreflight.com/api/badge/clean-core/bapi-equi-change.svg)](https://erppreflight.com/en/sap/clean-core/bapi-equi-change)
+```markdown
+[![SAP Clean Core: BAPI_EQUI_CHANGE](https://erppreflight.com/api/badge/clean-core/bapi-equi-change.svg)](https://erppreflight.com/en/sap/clean-core/bapi-equi-change)
+```
+
+### BAPI_ALM_ORDER_MAINTAIN
+[![SAP Clean Core: BAPI_ALM_ORDER_MAINTAIN](https://erppreflight.com/api/badge/clean-core/bapi-alm-order-maintain.svg)](https://erppreflight.com/en/sap/clean-core/bapi-alm-order-maintain)
+```markdown
+[![SAP Clean Core: BAPI_ALM_ORDER_MAINTAIN](https://erppreflight.com/api/badge/clean-core/bapi-alm-order-maintain.svg)](https://erppreflight.com/en/sap/clean-core/bapi-alm-order-maintain)
+```
+
+### I_EQUIPMENT
+[![SAP Clean Core: I_EQUIPMENT](https://erppreflight.com/api/badge/clean-core/i-equipment.svg)](https://erppreflight.com/en/sap/clean-core/i-equipment)
+```markdown
+[![SAP Clean Core: I_EQUIPMENT](https://erppreflight.com/api/badge/clean-core/i-equipment.svg)](https://erppreflight.com/en/sap/clean-core/i-equipment)
+```
+
+### I_FUNCTIONALLOCATION
+[![SAP Clean Core: I_FUNCTIONALLOCATION](https://erppreflight.com/api/badge/clean-core/i-functionallocation.svg)](https://erppreflight.com/en/sap/clean-core/i-functionallocation)
+```markdown
+[![SAP Clean Core: I_FUNCTIONALLOCATION](https://erppreflight.com/api/badge/clean-core/i-functionallocation.svg)](https://erppreflight.com/en/sap/clean-core/i-functionallocation)
+```
+
+### /SCWM/EX4_CORE_CR_INT_CR
+[![SAP Clean Core: /SCWM/EX4_CORE_CR_INT_CR](https://erppreflight.com/api/badge/clean-core/~scwm~ex4-core-cr-int-cr.svg)](https://erppreflight.com/en/sap/clean-core/~scwm~ex4-core-cr-int-cr)
+```markdown
+[![SAP Clean Core: /SCWM/EX4_CORE_CR_INT_CR](https://erppreflight.com/api/badge/clean-core/~scwm~ex4-core-cr-int-cr.svg)](https://erppreflight.com/en/sap/clean-core/~scwm~ex4-core-cr-int-cr)
+```
+
+## Application Platform, Jobs, Change Docs & Archiving (Basis)
+
+### T006
+[![SAP Clean Core: T006](https://erppreflight.com/api/badge/clean-core/t006.svg)](https://erppreflight.com/en/sap/clean-core/t006)
+```markdown
+[![SAP Clean Core: T006](https://erppreflight.com/api/badge/clean-core/t006.svg)](https://erppreflight.com/en/sap/clean-core/t006)
+```
+
+### CDHDR
+[![SAP Clean Core: CDHDR](https://erppreflight.com/api/badge/clean-core/cdhdr.svg)](https://erppreflight.com/en/sap/clean-core/cdhdr)
+```markdown
+[![SAP Clean Core: CDHDR](https://erppreflight.com/api/badge/clean-core/cdhdr.svg)](https://erppreflight.com/en/sap/clean-core/cdhdr)
+```
+
+### CDPOS
+[![SAP Clean Core: CDPOS](https://erppreflight.com/api/badge/clean-core/cdpos.svg)](https://erppreflight.com/en/sap/clean-core/cdpos)
+```markdown
+[![SAP Clean Core: CDPOS](https://erppreflight.com/api/badge/clean-core/cdpos.svg)](https://erppreflight.com/en/sap/clean-core/cdpos)
 ```
 
 ### BAL_DB_SEARCH
@@ -272,6 +384,24 @@ Every badge below renders live from `https://erppreflight.com/api/badge/clean-co
 [![SAP Clean Core: CL_ABAP_TYPEDESCR](https://erppreflight.com/api/badge/clean-core/cl-abap-typedescr.svg)](https://erppreflight.com/en/sap/clean-core/cl-abap-typedescr)
 ```markdown
 [![SAP Clean Core: CL_ABAP_TYPEDESCR](https://erppreflight.com/api/badge/clean-core/cl-abap-typedescr.svg)](https://erppreflight.com/en/sap/clean-core/cl-abap-typedescr)
+```
+
+### CL_ABAP_CONTEXT_INFO
+[![SAP Clean Core: CL_ABAP_CONTEXT_INFO](https://erppreflight.com/api/badge/clean-core/cl-abap-context-info.svg)](https://erppreflight.com/en/sap/clean-core/cl-abap-context-info)
+```markdown
+[![SAP Clean Core: CL_ABAP_CONTEXT_INFO](https://erppreflight.com/api/badge/clean-core/cl-abap-context-info.svg)](https://erppreflight.com/en/sap/clean-core/cl-abap-context-info)
+```
+
+### CL_APJ_RT_API
+[![SAP Clean Core: CL_APJ_RT_API](https://erppreflight.com/api/badge/clean-core/cl-apj-rt-api.svg)](https://erppreflight.com/en/sap/clean-core/cl-apj-rt-api)
+```markdown
+[![SAP Clean Core: CL_APJ_RT_API](https://erppreflight.com/api/badge/clean-core/cl-apj-rt-api.svg)](https://erppreflight.com/en/sap/clean-core/cl-apj-rt-api)
+```
+
+### CL_ARCH_RELOAD_API
+[![SAP Clean Core: CL_ARCH_RELOAD_API](https://erppreflight.com/api/badge/clean-core/cl-arch-reload-api.svg)](https://erppreflight.com/en/sap/clean-core/cl-arch-reload-api)
+```markdown
+[![SAP Clean Core: CL_ARCH_RELOAD_API](https://erppreflight.com/api/badge/clean-core/cl-arch-reload-api.svg)](https://erppreflight.com/en/sap/clean-core/cl-arch-reload-api)
 ```
 
 ### I_PRODUCTTP_2
