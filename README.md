@@ -171,3 +171,9 @@ Full workflow docs: [enwecklerpro/sap-clean-core-action](https://github.com/enwe
 ---
 
 *Independent open-source reference maintained by [Taha Khattari](https://github.com/enwecklerpro) / [ERP Preflight](https://erppreflight.com/en). Not affiliated with SAP SE. SAP, ABAP, Fiori, and S/4HANA are trademarks of SAP SE.*
+
+## Interactive S/4HANA Preflight Demo & Audit Pass
+
+- **[Inspect 7 Live SAP Failure Scenarios & What-If Simulation (No Login Required)](https://erppreflight.com/en/demo)**
+- **[Free 50-Object Clean Core Batch Check](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)**
+- **[Plans & Single-Project Audit Pass (Starter €29/mo · Pro €99/mo · Invoice/PO for Partners)](https://erppreflight.com/en/pricing)**
