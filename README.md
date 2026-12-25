@@ -1,4 +1,6 @@
-# SAP S/4HANA Clean Core & ABAP Cloud Successor Cheatsheet
+﻿# SAP S/4HANA Clean Core & ABAP Cloud Successor Cheatsheet
+
+> **New (2027 Readiness):** See the [SAP S/4HANA 2027 Pre-Migration & Cutover Checklist](./S4HANA_2027_PRE_MIGRATION_CHECKLIST.md) — covering dynamic ABAP calls, OPD/BRFplus, Adobe Forms .xdp, Fiori HTTP 403, and CTS transport ordering — plus the [S/4HANA 2027 Audit & ROI Calculator](https://erppreflight.com/en/s4hana-2027-audit).
 
 [![GitHub Marketplace Action](https://img.shields.io/badge/GitHub%20Marketplace-sap--clean--core--action-2563eb?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/sap-s-4hana-clean-core-check)
 [![Live Bulk Clean Core Checker](https://img.shields.io/badge/Free%20Tool-Bulk%20Clean%20Core%20Checker-059669)](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)
@@ -177,3 +179,4 @@ Full workflow docs: [enwecklerpro/sap-clean-core-action](https://github.com/enwe
 - **[Inspect 7 Live SAP Failure Scenarios & What-If Simulation (No Login Required)](https://erppreflight.com/en/demo)**
 - **[Free 50-Object Clean Core Batch Check](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)**
 - **[Plans & Single-Project Audit Pass (Starter €29/mo · Pro €99/mo · Invoice/PO for Partners)](https://erppreflight.com/en/pricing)**
+
